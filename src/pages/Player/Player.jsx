@@ -19,9 +19,10 @@ const Player = () => {
         method: 'GET',
         headers: {
             accept: 'application/json',
-            Authorization: 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJmYjEzODk2OTRiMjhlNzBlYjEyOGQxNWY4MGI5YTQ2MyIsIm5iZiI6MTc5NTE4MzY3OS4xODIwMDAyLCJzdWIiOiI2YjAwNTQzZjE5YTM4YzYzZTBlYjNmMmMiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.PHmw_-z8eMLV1vTQonZUwcQ89IT7ZHtqDyQRQtjH8AY'
+            Authorization: `Bearer ${import.meta.env.VITE_TMDB_TOKEN}`
         }
     };
+
     useEffect(() => {
         fetch(`https://api.themoviedb.org/3/movie/${id}/videos?language=en-US`, options)
             .then(res => res.json())
