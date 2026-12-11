@@ -1,12 +1,49 @@
-# React + Vite
+# 🎬 Streamly (Netflix-inspired clone)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive streaming UI built to practice real-world React: authentication, API data and routing. Demo project for learning, not affiliated with Netflix.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+https://streamly-sid.vercel.app
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Login and signup with Firebase Authentication
+- Hero banner with a featured title
+- Movie rows (Now Playing, Top Rated, Popular, Upcoming) from the TMDB API
+- Trailer playback on a dedicated player page
+- Horizontal scroll with mouse wheel
+- Responsive layout
+
+## 🛠️ Tech Stack
+
+- React + Vite
+- React Router
+- Firebase Auth + Firestore
+- TMDB API
+- Deployed on Vercel
+
+## ⚙️ Run Locally
+
+1. Clone the repo
+   ```bash
+   git clone https://github.com/SiddhantDwivedi1/Netflix-Clone.git
+   cd Netflix-Clone
+   ```
+2. Install packages
+   ```bash
+   npm install
+   ```
+3. Create a `.env` file in the project root:
+
+4. Start the app
+   ```bash
+   npm run dev
+   ```
+
+## 👨‍💻 Author
+
+**Siddhant Dhar Dwivedi**
+
+- GitHub: [SiddhantDwivedi1](https://github.com/SiddhantDwivedi1)
+- LinkedIn: [siddhantdwivedi25](https://linkedin.com/in/siddhantdwivedi25)
