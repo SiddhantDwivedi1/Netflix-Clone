@@ -11,3 +11,10 @@ body {
   color: white;
   font-family: 'poppins';
 }
+
+.brand{
+    color: #e50914;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
